@@ -2,6 +2,16 @@
 
 An AI-powered lead automation SaaS that scrapes company websites, summarizes business details, scores lead quality, stores leads in a CRM dashboard, and triggers automated email and Slack follow-ups using n8n, OpenAI, Supabase, and React.
 
+
+
+
+## Demo Live
+https://aileadautomation.netlify.app
+
+## UI Preview 
+![img1](docs/img1.png)
+![img2](docs/img2.png)
+
 ## Overview
 
 This project is designed as a real business workflow, not a generic starter app. It combines AI enrichment, SaaS-style lead handling, CRM visibility, and automated outreach in one end-to-end system.
